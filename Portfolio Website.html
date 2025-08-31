@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body{
+            text-align: center;
+        }
+
+        nav{
+            background-color: whitesmoke;
+            padding: 10px;
+        }
+
+        ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        li{
+            float: left;
+        }
+
+        li a{
+            display: block;
+        }
+
+        li a:hover{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+
+            <li><a href="About us.html">About us</a></li>
+
+            <li><a href="Contact us.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <h2>Intresting imformation</h2>
+
+    <img src="Tiger image.jpg">
+    <br>
+    <button onclick="tiger()">Read More!</button>
+    <p id="tiger-info"></p>
+
+    <img src="Lion image.jpg">
+    <br>
+    <button onclick="lion()">Read More!</button>
+    <p id="lion-info"></p>
+
+    <script>
+        function tiger() {
+            document.getElementById('tiger-info').innerHTML =
+            'Tigers are fascinating creatures known for their strength, striking appearance, and unique behaviors.They are the largest cats in the world, boasting unique stripe patterns and powerful hunting skills.They are also skilled swimmers and can live for up to 25 years.';
+        }
+
+        function lion() {
+            document.getElementById('lion-info').innerHTML =
+            "Lions are fascinating creatures known for their social structure, hunting prowess, and powerful roars. They live in groups called prides, typically consisting of related females, their offspring, and a few males. Female lions are the primary hunters, often working together to bring down large prey. A lion's roar can be heard up to 5 miles away.Despite their reputation as the king of the  jungle, lions primarily inhabit savannas and grasslands.";
+        }
+    </script>
+</body>
+</html>
